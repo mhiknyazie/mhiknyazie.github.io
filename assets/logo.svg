@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 72" role="img" aria-label="Husnain Khan logo">
+  <title>Husnain Khan</title>
+  <!-- Monogram block with hard offset shadow -->
+  <rect x="7" y="7" width="56" height="56" fill="#E327D6"/>
+  <rect x="2" y="2" width="56" height="56" fill="#141414"/>
+  <!-- h -->
+  <path d="M13 13h8v13.5c2-2.6 5-4 8.4-4 6 0 9.6 4 9.6 10.6V48h-8V34.6c0-3.4-1.6-5.2-4.6-5.2-3.2 0-5.4 2.2-5.4 6V48h-8z" fill="#fff"/>
+  <!-- k (cyan) -->
+  <path d="M40 13h6v21.5l7.4-10.7h7l-8.6 11.6L61 48h-7.2l-5.6-9-2.2 2.8V48h-6z" fill="#3DD9E0"/>
+  <!-- Wordmark -->
+  <text x="76" y="27" font-family="Lexend, 'Arial Black', Arial, sans-serif" font-size="17" font-weight="500" fill="#141414" letter-spacing="0.5">husnain</text>
+  <text x="74" y="56" font-family="Lexend, 'Arial Black', Arial, sans-serif" font-size="34" font-weight="800" fill="#141414" letter-spacing="-1">khan</text>
+  <rect x="158" y="46" width="9" height="9" fill="#E327D6"/>
+  <!-- colour bars -->
+  <rect x="76" y="62" width="26" height="5" fill="#E327D6"/>
+  <rect x="106" y="62" width="26" height="5" fill="#3DD9E0"/>
+</svg>
